@@ -1,0 +1,303 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+body{
+    background: linear-gradient(to right, #ff0000af, #ff00e6);
+    padding: 0;
+    margin: 0;
+}
+
+.clock{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background-image: url(../images/makka.jpg);
+    background-position: center;
+    background-size: cover;
+    margin: 100px auto 0px auto;
+    position: relative;
+    border: 20px solid rgb(0, 0, 0);
+}
+
+.center{
+    background: #000;
+    position: absolute;
+    left: calc(50% - 10px);
+    top: calc(50% - 10px);
+    width: 20px;
+    border-radius: 50%;
+    z-index: 20;
+}
+
+.hourHand{
+    width: 10px;
+    height: 75px;
+    background: #000;
+    transform-origin: bottom center;
+    border-radius: 4px;
+    position: absolute;
+    top: 52px;
+    left: 130px;
+    z-index: 10;
+    transition-timing-function: cubic-bezier(0.1, 2.7, 0.58,1);
+    transform: rotate(360deg);
+}
+
+.secondHand{
+    width: 2px;
+    height: 120px;
+    background: #ff0000;
+    transform-origin: bottom center;
+    border-radius: 4px;
+    position: absolute;
+    top: 8px;
+    left: 134px;
+    transition: all 0.06s;
+    transition-timing-function: cubic-bezier(0.1, 2.7, 0.58, 1);
+    z-index: 8;
+    transform: rotate(360deg);
+}
+.dumaloq{
+    width: 15px;
+    height: 15px;
+    background: #000;
+    border-radius: 50%;
+    position: relative;
+    top: 46%;
+    left: 48%;
+    z-index: 763567;
+}
+
+.minuteHand{
+    width: 5px;
+    height: 120px;
+    background: #000;
+    transform-origin: bottom center;
+    border-radius: 4px;
+    position: absolute;
+    top: 8px;
+    left: 132px;
+    z-index: 9;
+    transition-timing-function: cubic-bezier(0.1, 2.7, 0.58, 1);
+   transform: rotate(360deg);
+}
+
+.time small{
+    color: #e60606;
+    transition: all 0.05s;
+    transition-timing-function: cubic-bezier(0.1, 2.7, 0.58, 1);
+}
+
+.time{
+    position: absolute;
+    left: 20%;
+    top: 36%;
+    font-size: 16px;
+    font-weight: bold;
+    color: #000;
+    width: 64px;
+    height: 22px;
+    padding: 1.5px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    box-shadow: inset 0 0 20px #000000;
+    background-color: #fff;
+    z-index: 920847;
+}
+
+.list{
+    list-style: none;
+    padding: 0;
+}
+
+.item{
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    text-align: center;
+    line-height: 20px;
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.item:nth-child(1){
+    right: 22%;
+    top: 6.5%;
+}
+
+.item:nth-child(2){
+    right: 6%;
+    top: 25%;
+}
+
+.item:nth-child(3){
+    right: 1%;
+    top: calc(50% - 5%);
+    font-size: 24px;
+    font-weight: bold;
+    color: #ff0000;
+}
+
+.item:nth-child(4){
+    right: 6%;
+    top: 69%;
+}
+
+.item:nth-child(5){
+    right: 22%;
+    top: 84%;
+}
+
+.item:nth-child(6){
+    right: calc(55% - 10%);
+    top: calc(99% - 20px);
+    color: #ff0000;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.item:nth-child(7){
+    left: 22%;
+    top: 84%;
+}
+
+.item:nth-child(8){
+    left: 6%;
+    top: 69%;
+}
+
+.item:nth-child(9){
+    left: 1%;
+    top: calc(50% - 10px);
+    font-size: 24px;
+    color: #ff0000;
+    font-weight: bold;
+}
+
+.item:nth-child(10){
+    left: 6%;
+    top: 26%;
+}
+
+.item:nth-child(11){
+    left: 22%;
+    top: 6.5%;
+}
+
+.item:nth-child(12){
+    right: calc(50% - 10px);
+    top: 1%;
+    color: #ff0000;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+
+@media (max-width: 768px){
+    .clock{
+        width: 240px;
+        height: 240px;
+        border: 15px solid #000;
+        margin-top: 80px;
+    }
+
+    .hourHand{
+        height: 60px;
+        left: 115px;
+        top: 45px;
+    }
+
+    .minuteHand{
+        height: 95px;
+        left: 118px;
+        top: 12px;
+    }
+
+    .secondHand{
+        height: 100px;
+        left: 119px;
+        top: 12px;
+    }
+
+    .time{
+        font-size: 14px;
+        width: 58px;
+        height: 20px;
+    }
+
+    .item{
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px){
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    .clock{
+        width: 200px;
+        height: 200px;
+        border: 12px solid #000;
+        margin: 0;
+    }
+
+    .hourHand{
+        height: 50px;
+        left: 95px;
+        top: 40px;
+        width: 8px;
+    }
+
+    .minuteHand{
+        height: 80px;
+        left: 97px;
+        top: 10px;
+        width: 4px;
+    }
+
+    .secondHand{
+        height: 90px;
+        left: 98px;
+        top: 10px;
+        width: 2px;
+    }
+
+    .center,
+    .dumaloq{
+        width: 12px;
+        height: 12px;
+    }
+
+    .time{
+        font-size: 12px;
+        width: 52px;
+        height: 18px;
+        left: 22%;
+        top: 38%;
+    }
+
+    .item{
+        font-size: 12px;
+    }
+
+    .item:nth-child(3),
+    .item:nth-child(6),
+    .item:nth-child(9),
+    .item:nth-child(12){
+        font-size: 18px;
+    }
+}
+
+
+
